@@ -38,7 +38,7 @@
 
 - `paper_stocks`テーブルからリクエストされた`paper_id`を条件にレコードを削除
 
-## papers
+## /papers
 
 ### GET
 
