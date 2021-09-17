@@ -49,6 +49,8 @@ __リクエストパラメータによってWHERE句が異なるので注意__
 SELECT arxiv_queries.arxiv_query_id,
     arxiv_queries.arxiv_query,
     papers.paper_id,
+    papers.title,
+    papers.abstract,
     to_char(papers.created_at, 'yyyy/mm/dd') as created_at,
     CASE
         WHEN paper_stocks.is_checked IS NULL THEN False
