@@ -2,7 +2,7 @@
 
 リクエストとレスポンスに関してはswaggerを参照すること
 
-## /arxiv_quey
+## /arxiv_query
 
 ### GET
 
